@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: https://*.googleusercontent.com https://fiteqlskauepyiscjepl.supabase.co https://clan.akamai.steamstatic.com https://shared.akamai.steamstatic.com; connect-src 'self' https://fiteqlskauepyiscjepl.supabase.co wss://fiteqlskauepyiscjepl.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deepfold: One Day Deep · Press kit · MinGongbang Games</title>
+<meta name="description" content="Press kit for Deepfold: One Day Deep, a papercraft mining story from a one-person studio in South Korea. Fact sheet, description, features, gameplay video, screenshots, logos and key art.">
+<meta name="theme-color" content="#f6f5f2">
+<link rel="canonical" href="https://suritola.github.io/deepfold-presskit.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MinGongbang Games">
+<meta property="og:title" content="Deepfold: One Day Deep · Press kit">
+<meta property="og:description" content="A papercraft mining story from a one-person studio in South Korea. Coming to Steam on March 6, 2027. Free demo out now.">
+<meta property="og:url" content="https://suritola.github.io/deepfold-presskit.html">
+<meta property="og:image" content="https://suritola.github.io/img/df_og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deepfold: One Day Deep">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deepfold: One Day Deep · Press kit">
+<meta name="twitter:description" content="A papercraft mining story from a one-person studio. Coming to Steam on March 6, 2027.">
+<meta name="twitter:image" content="https://suritola.github.io/img/df_og.jpg">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/site.css?v=6">
+<link rel="stylesheet" href="css/auth.css?v=2">
+<style>
+/* press kit page only (same blocks as presskit.html, plus video and section nav) */
+.header .menu-btn{margin-left:auto}
+@media(min-width:1024px){.header .menu-btn{margin-left:0}}
+.pk-hero{display:grid;gap:20px;align-items:center}
+.pk-hero>*,.pk-grid>*,.stack>*{min-width:0}
+@media(min-width:1024px){.pk-hero{grid-template-columns:5fr 7fr;gap:40px}}
+.pk-hero img{width:100%;height:auto;border-radius:var(--r);display:block}
+.pk-logo{width:min(100%,360px);height:auto}
+.btn--wish{min-height:56px;padding:0 1.75rem;font-size:1.0625rem}
+.row{flex-wrap:wrap}
+.pk-toc{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.95rem}
+.pk-grid{display:grid;gap:18px}
+@media(min-width:1024px){.pk-grid{grid-template-columns:4fr 8fr;align-items:start}}
+.facts{display:grid;margin:0}
+.facts>div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.facts>div:first-child{border-top:0;padding-top:0}
+.facts dt{color:var(--ink-2);font-weight:600}
+.facts dd{margin:0;overflow-wrap:anywhere}
+.facts small{display:block;color:var(--ink-2);margin-top:4px;line-height:1.5}
+@media(max-width:399px){.facts>div{grid-template-columns:1fr;gap:2px}}
+.copy p+p{margin-top:12px}
+.copy h3{font-size:1.05rem;margin:22px 0 8px}
+.copy h3:first-child{margin-top:0}
+.copy ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.quote{font-style:italic;color:var(--ink-2);border-left:3px solid var(--df-peach);padding-left:12px}
+.video{display:grid;gap:16px}
+@media(min-width:1024px){.video{grid-template-columns:7fr 5fr;align-items:center;gap:28px}}
+.video a.thumb{position:relative;display:block;border-radius:var(--r-sm);overflow:hidden}
+.video a.thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.video a.thumb span{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(23,24,28,.72);display:grid;place-items:center;transition:background var(--t-fast)}
+.video a.thumb:hover span,.video a.thumb:focus-visible span{background:rgba(23,24,28,.9)}
+.video a.thumb svg{width:30px;height:30px;fill:#fff;margin-left:4px}
+.shots{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:640px){.shots{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.shots{grid-template-columns:repeat(3,1fr)}}
+.shots figure{margin:0;display:grid;gap:6px;align-content:start}
+.shots a{display:block;border-radius:var(--r-sm);overflow:hidden}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.shots figcaption,.assets figcaption{font-size:.9rem;color:var(--ink-2)}
+.assets{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.assets{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.assets{grid-template-columns:repeat(4,1fr)}}
+.assets figure{margin:0;display:grid;gap:6px;align-content:start}
+.assets img{width:100%;height:auto;border-radius:var(--r-sm);background:var(--paper-2)}
+.assets .logo-box{padding:18px;box-sizing:border-box}
+.card h2{margin-bottom:14px}
+.card .row--between h2{margin:0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header header--solid" id="header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="MinGongbang Games home">
+      <img class="mark" src="img/logo-mark.svg" width="28" height="28" alt="">
+      <span><span>MinGongbang Games</span><small>INDIE GAME STUDIO</small></span>
+    </a>
+    <nav class="nav" aria-label="Main menu">
+      <a href="index.html#deepfold">Deepfold</a>
+      <a href="index.html#soulsaver">Soul Saver</a>
+      <a href="index.html#news">News</a>
+      <a href="download.html">Download</a>
+      <a href="deepfold-presskit.html" aria-current="page">Press kit</a>
+    </nav>
+    <button class="menu-btn" type="button" id="menuBtn" aria-label="Open menu" aria-haspopup="dialog" aria-controls="menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<dialog class="menu" id="menu" aria-label="Menu">
+  <div class="menu-in">
+    <div class="menu-top">
+      <span class="brand"><img class="mark" src="img/logo-mark.svg" width="28" height="28" alt=""><span><span>MinGongbang Games</span><small>MINGONGBANG GAMES</small></span></span>
+      <button class="menu-close" type="button" id="menuClose" aria-label="Close menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <ul class="menu-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#deepfold">Deepfold <small>March 6, 2027</small></a></li>
+      <li><a href="index.html#soulsaver">Soul Saver <small>Out on Steam</small></a></li>
+      <li><a href="index.html#news">News</a></li>
+      <li><a href="download.html">Download</a></li>
+      <li><a href="deepfold-presskit.html">Press kit</a></li>
+    </ul>
+  </div>
+</dialog>
+
+<main id="main" class="page">
+  <div class="wrap stack">
+    <div class="pk-hero">
+      <div class="page-head" style="margin:0">
+        <span class="kicker kicker--brand">Press kit</span>
+        <h1><img class="pk-logo" src="img/df_logo_dark-480.webp" srcset="img/df_logo_dark-480.webp 480w, img/df_logo_dark.webp 1100w" sizes="360px" width="1100" height="370" alt="Deepfold: One Day Deep"></h1>
+        <p class="lead">A papercraft mining story from a one-person studio in South Korea. Coming to Steam on March 6, 2027. The free demo is out now.</p>
+        <div class="row">
+          <a class="btn btn--wish" href="https://store.steampowered.com/app/5616970/?utm_source=press&amp;utm_medium=presskit&amp;utm_campaign=beta100" target="_blank" rel="noopener">Wishlist on Steam</a>
+          <a class="btn btn--light" href="assets/presskit/deepfold_presskit.zip" download>Download everything (ZIP, 12 MB)</a>
+        </div>
+      </div>
+      <img src="assets/presskit/capsule_main-720.webp" srcset="assets/presskit/capsule_main-720.webp 720w, assets/presskit/capsule_main-1232.webp 1232w" sizes="(min-width:1024px) 58vw, 100vw" width="1232" height="706" alt="Deepfold: One Day Deep main capsule: a mining town at dusk above a deep cross-section, with a glowing letter far below" fetchpriority="high">
+    </div>
+
+    <nav class="pk-toc" aria-label="On this page">
+      <a class="link" href="#facts">Fact sheet</a>
+      <a class="link" href="#about">Description</a>
+      <a class="link" href="#features">Features</a>
+      <a class="link" href="#video">Video</a>
+      <a class="link" href="#screenshots">Screenshots</a>
+      <a class="link" href="#logos">Logos and art</a>
+      <a class="link" href="#studio">Studio</a>
+      <a class="link" href="#korean" lang="ko">한국어</a>
+      <a class="link" href="#contact">Contact</a>
+    </nav>
+
+    <div class="pk-grid">
+      <section class="card" id="facts" aria-labelledby="facts-h">
+        <h2 id="facts-h">Fact sheet</h2>
+        <dl class="facts">
+          <div><dt>Title</dt><dd>Deepfold: One Day Deep</dd></div>
+          <div><dt>Developer</dt><dd>MinGongbang Games<small>One-person studio, South Korea</small></dd></div>
+          <div><dt>Publisher</dt><dd>Self-published</dd></div>
+          <div><dt>Release date</dt><dd>March 6, 2027 (Steam)</dd></div>
+          <div><dt>Demo</dt><dd>Free on Steam now<small>v1.0.0 Beta, updated December 1, 2026</small></dd></div>
+          <div><dt>Platforms</dt><dd>Windows, macOS, Linux / SteamOS</dd></div>
+          <div><dt>Genre</dt><dd>Papercraft mining, story</dd></div>
+          <div><dt>Languages</dt><dd>Interface and subtitles in 20 languages. Full voice acting in Korean and English.<small>English, Korean, Simplified Chinese, Traditional Chinese, Japanese, French, German, Spanish (Spain), Spanish (Latin America), Portuguese (Brazil), Russian, Ukrainian, Italian, Polish, Dutch, Czech, Turkish, Indonesian, Thai, Vietnamese</small></dd></div>
+          <div><dt>Controls</dt><dd>Keyboard and mouse. Partial controller support.</dd></div>
+          <div><dt>Accessibility</dt><dd>Extra-large text, reduced motion, screen shake off. 16:9, 16:10 and 21:9 displays.</dd></div>
+          <div><dt>Steam</dt><dd><a class="link" href="https://store.steampowered.com/app/5616970/?utm_source=press&amp;utm_medium=presskit&amp;utm_campaign=beta100" target="_blank" rel="noopener">store.steampowered.com/app/5616970</a></dd></div>
+          <div><dt>Press kit</dt><dd><a class="link" href="assets/presskit/deepfold_presskit.zip" download>deepfold_presskit.zip (12 MB)</a></dd></div>
+          <div><dt>Contact</dt><dd>Reply to the email you received, or Discord <a class="link" href="https://discord.gg/fx8krk47Us" target="_blank" rel="noopener">discord.gg/fx8krk47Us</a></dd></div>
+        </dl>
+      </section>
+
+      <section class="card copy" id="about" aria-labelledby="about-h">
+        <h2 id="about-h">Description</h2>
+        <h3>Short description</h3>
+        <p>In 2019, an accident trapped your grandmother 66 million years in the past. She lived there 20 years. With her time drill, plant ore in the past, fast-forward millions of years, and mine it by hand today. Each upgrade brings up her next letter. A papercraft mining story in 3 parts. Take your time.</p>
+
+        <h3>Letters from 66 million years ago</h3>
+        <p>In 2019, an accident carried your grandmother, a geologist, 66 million years into the past in a capsule. She never came back. She lived there for 20 years, and she wrote letters.</p>
+        <p>It is autumn 2035. You inherit her closed mine in the old mining town of Noeuljae, and the time drill asleep in her shed. The drill can only send objects into the past and bring stone back up. Each time you upgrade it, one of her letters comes up with the stone.</p>
+        <p class="quote">What a long sunset. Button fell asleep leaning on my knee. Grandma lived long, and lived well. Don't worry.</p>
+
+        <h3>Plant ore in the past, then fast-forward</h3>
+        <p>Scroll the timeline down to uncover the land of a past age and lay an ore card on it. Press fast-forward, and millions of years pass in seconds. The ground buries what you planted, layer by layer, until it becomes a seam.</p>
+
+        <h3>Dig it out by hand</h3>
+        <p>Back in the present, dig down to your seam one tile at a time. Sell the ore, fill orders from customers in ages past, and upgrade the drill to read deeper into the stripes beneath the house. In Part 1, your gear keeps getting better, and Noeuljae's retired miners, ore carts and conveyors take over the work your hands used to do.</p>
+        <p>Grandma also buried tins of samples before the accident. Her picture notes show something above the ground: find it, dig straight under it, and the tin holds her worn drill bit and a sample stone. Lay sand or mud beside a hot seam, and new minerals such as quartz, garnet and pyrite grow there over time.</p>
+
+        <h3>Read, fold, unfold: three parts, one story</h3>
+        <p>All three parts are in the game. Each one opens when you finish the one before.</p>
+        <ul>
+          <li><strong>Part 1 · Read</strong>: Autumn 2035. Read the stripes under her house and her twelve letters. They come up from the top down, so the last one she wrote reaches you first.</li>
+          <li><strong>Part 2 "The Fold" · Fold</strong>: Autumn 2036. The ground under the house is made a protected zone, and a low mechanical hum starts beyond the western ridge. Fold the land to bring what lies deep within reach.</li>
+          <li><strong>Part 3 "The Unfold" · Unfold</strong>: Spring 2037. Twelve plots lie overturned, bottom side up. Pull each one flat again, read it, and show what you find to the family who sold it.</li>
+        </ul>
+
+        <h3>A world cut from paper</h3>
+        <p>The ground, the town and the people are all torn, cut and layered paper. Zoom in and new detail appears: paper fibers, nail heads, tiny crystals.</p>
+
+        <h3 id="features">Features</h3>
+        <ul>
+          <li>A story told in letters and a few words from customers, not long speeches. Every letter is true.</li>
+          <li>Plant, fast-forward, dig: a mining loop where you make the seams yourself.</li>
+          <li>Gear and helpers that make digging faster as the story moves on.</li>
+          <li>A treasure hunt for the sample tins Grandma buried, guided by her picture notes.</li>
+          <li>A quiet piano soundtrack. Ore rings out on piano keys.</li>
+          <li>Voiced characters, with interface and subtitles in 20 languages.</li>
+          <li>Extra-large text, reduced motion and screen shake off. Supports 16:9, 16:10 and 21:9.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card" id="video" aria-labelledby="video-h">
+      <h2 id="video-h">Video</h2>
+      <div class="video">
+        <a class="thumb" href="https://youtu.be/FD9BgNRwDVQ" target="_blank" rel="noopener" aria-label="Watch the 40-second gameplay video on YouTube"><img src="assets/presskit/gameplay_thumb.webp" width="1280" height="720" alt="Gameplay video thumbnail: layers of ground pile up under the Deepfold logo" loading="lazy"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></a>
+        <div class="copy">
+          <h3>Gameplay, 40 seconds</h3>
+          <p>Digging, planting ore in the past, fast-forwarding, a buried tin and a capsule coming up the drill pipe. No narration, no story scenes. Recorded from the v1.0.0 Beta demo at 1080p60.</p>
+          <p><a class="link" href="https://youtu.be/FD9BgNRwDVQ" target="_blank" rel="noopener">youtu.be/FD9BgNRwDVQ</a></p>
+          <p class="muted">The trailer is on the <a class="link" href="https://store.steampowered.com/app/5616970/?utm_source=press&amp;utm_medium=presskit&amp;utm_campaign=beta100" target="_blank" rel="noopener">Steam page</a>. If you need the MP4 file, ask in your email reply and we will send it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="screenshots" aria-labelledby="shots-h">
+      <div class="row row--between" style="margin-bottom:14px">
+        <h2 id="shots-h">Screenshots</h2>
+        <a class="link" href="assets/presskit/deepfold_presskit.zip" download>All 12 are in the ZIP</a>
+      </div>
+      <div class="shots">
+        <figure><a href="assets/presskit/screenshots/01_noeuljae_dusk.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/01_noeuljae_dusk-640.webp" width="640" height="360" alt="Noeuljae at dusk: the old mining town above a lamp-lit tunnel" loading="lazy"></a><figcaption>Noeuljae at dusk: the old mining town above a lamp-lit tunnel</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/02_first_letter.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/02_first_letter-640.webp" width="640" height="360" alt="Grandma&#x27;s first letter comes up with the stone" loading="lazy"></a><figcaption>Grandma&#x27;s first letter comes up with the stone</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/03_plant_ore_card.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/03_plant_ore_card-640.webp" width="640" height="360" alt="An ore card lands on the ground of 70 million years ago" loading="lazy"></a><figcaption>An ore card lands on the ground of 70 million years ago</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/04_fast_forward.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/04_fast_forward-640.webp" width="640" height="360" alt="Fast-forward: millions of years of ground pile up in seconds" loading="lazy"></a><figcaption>Fast-forward: millions of years of ground pile up in seconds</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/05_dig_copper.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/05_dig_copper-640.webp" width="640" height="360" alt="Digging toward a copper seam by hand, zoomed in" loading="lazy"></a><figcaption>Digging toward a copper seam by hand, zoomed in</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/06_miners_conveyor.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/06_miners_conveyor-640.webp" width="640" height="360" alt="Noeuljae&#x27;s retired miners and a conveyor take over the work" loading="lazy"></a><figcaption>Noeuljae&#x27;s retired miners and a conveyor take over the work</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/07_drill_pipe.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/07_drill_pipe-640.webp" width="640" height="360" alt="The drill pipe brings a capsule up through the layers" loading="lazy"></a><figcaption>The drill pipe brings a capsule up through the layers</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/08_blast.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/08_blast-640.webp" width="640" height="360" alt="Blasting through hard rock" loading="lazy"></a><figcaption>Blasting through hard rock</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/09_deep_mine.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/09_deep_mine-640.webp" width="640" height="360" alt="Deep in the mine, 160 m down" loading="lazy"></a><figcaption>Deep in the mine, 160 m down</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/10_headframe.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/10_headframe-640.webp" width="640" height="360" alt="Back on the surface under the old headframe" loading="lazy"></a><figcaption>Back on the surface under the old headframe</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/11_part2_fold.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/11_part2_fold-640.webp" width="640" height="360" alt="Part 2: fold the land to bring what lies deep within reach" loading="lazy"></a><figcaption>Part 2: fold the land to bring what lies deep within reach</figcaption></figure>
+        <figure><a href="assets/presskit/screenshots/12_part3_unfold.jpg" target="_blank" rel="noopener"><img src="assets/presskit/thumbs/12_part3_unfold-640.webp" width="640" height="360" alt="Part 3: pull an overturned plot flat again and read it" loading="lazy"></a><figcaption>Part 3: pull an overturned plot flat again and read it</figcaption></figure>
+      </div>
+      <p class="muted" style="margin-top:14px">Click a picture for the full 1920×1080 JPG. English interface.</p>
+    </section>
+
+    <section class="card" id="logos" aria-labelledby="logos-h">
+      <div class="row row--between" style="margin-bottom:14px">
+        <h2 id="logos-h">Logos and art</h2>
+        <a class="btn btn--sm" href="assets/presskit/deepfold_presskit.zip" download>Download ZIP (12 MB)</a>
+      </div>
+      <div class="assets">
+        <figure><img class="logo-box" src="img/df_logo_dark-480.webp" width="480" height="161" alt="Deepfold: One Day Deep logo" loading="lazy"><figcaption>Game logo in English and Korean, for light and dark backgrounds (transparent PNG)</figcaption></figure>
+        <figure><img src="assets/presskit/keyart-720.webp" width="720" height="405" alt="Key art: the paper mining town of Noeuljae" loading="lazy"><figcaption>Key art 2560×1440, library hero 3840×1240</figcaption></figure>
+        <figure><img src="assets/presskit/capsule_main-720.webp" width="720" height="413" alt="Main capsule art" loading="lazy"><figcaption>Capsules: main 1232×706, header 920×430, small 462×174 (English and Korean)</figcaption></figure>
+        <figure><img src="assets/presskit/capsule_vertical-400.webp" width="400" height="479" alt="Vertical capsule art" loading="lazy"><figcaption>Vertical 748×896, library 600×900, studio logos (PNG and SVG)</figcaption></figure>
+      </div>
+      <p class="muted" style="margin-top:14px">Free to use in coverage of the game. Please don't alter the logos.</p>
+    </section>
+
+    <section class="card copy" id="studio" aria-labelledby="studio-h">
+      <h2 id="studio-h">About MinGongbang Games</h2>
+      <p>MinGongbang Games is a one-person studio in South Korea. Its first game, Soul Saver, came out on Steam in October 2026. Deepfold: One Day Deep is its second.</p>
+      <p class="muted">AI disclosure: AI tools were used for the character voices, the translations and some of the illustrations in the ending. Nothing is generated by AI while you play.</p>
+    </section>
+
+    <section class="card copy" id="korean" lang="ko" aria-labelledby="ko-h">
+      <h2 id="ko-h">한국어</h2>
+      <p class="muted" lang="en" style="margin-bottom:14px">Korean description for Korean-language coverage.</p>
+      <p>2019년, 할머니는 사고로 6,600만 년 전에 갇혔고 그곳에서 20년을 살았습니다. 할머니가 남긴 타임 드릴로 먼 과거에 광맥을 심고, 수백만 년을 빨리 감고, 지금의 땅을 손으로 파 내려갑니다. 드릴을 올릴 때마다 할머니 글씨의 편지가 한 통씩 올라옵니다. 땅을 읽고, 접고, 펼치는 1·2·3부가 모두 담긴 종이 오림 채굴 스토리 게임입니다. 천천히 와.</p>
+      <h3>6,600만 년 전에서 온 편지</h3>
+      <p>2019년, 지질학자였던 할머니는 사고로 캡슐을 탄 채 6,600만 년 전으로 가게 되었고, 다시 돌아오지 못했습니다. 할머니는 그곳에서 20년을 살며 편지를 썼습니다.</p>
+      <p>2035년 가을, 당신은 폐광촌 노을재에 있는 할머니의 문 닫은 광산과, 창고에 잠든 타임 드릴을 물려받습니다. 드릴은 물건만 과거로 보내고, 돌만 끌어올립니다. 드릴을 한 단계 올릴 때마다, 돌과 함께 할머니의 편지가 한 통씩 올라옵니다.</p>
+      <p class="quote">노을이 참 길구나. 단추가 무릎에 기대 잠들었어. 할머니는 오래, 잘 살았어. 걱정 마.</p>
+      <h3>과거에 심고, 빨리 감는다</h3>
+      <p>연대표를 내려 먼 과거의 땅을 드러내고, 그 위에 광맥 카드를 놓습니다. 빨리 감기를 누르면 수백만 년이 몇 초에 흐르고, 땅이 한 겹씩 쌓여 심은 것을 덮으며 광맥으로 만듭니다.</p>
+      <h3>지금의 땅에서 손으로 판다</h3>
+      <p>지금으로 돌아와, 내가 만든 광맥까지 한 칸씩 직접 파 내려갑니다. 광석을 팔아 여러 시대의 손님이 드릴로 보내온 주문을 채우고, 드릴을 올려 집 아래 땅속 줄무늬를 더 깊이 읽습니다. 1부에서는 장비가 점점 좋아지고, 노을재의 은퇴 광부와 광석 수레, 컨베이어가 손이 하던 일을 하나씩 맡아 갑니다.</p>
+      <h3>읽고, 접고, 펼친다 — 1·2·3부, 하나의 이야기</h3>
+      <p>1부, 2부, 3부가 모두 들어 있습니다. 앞 부의 엔딩을 보면 다음 부가 열립니다.</p>
+      <ul>
+        <li><strong>1부 · 읽는다</strong> — 2035년 가을. 할머니 집 아래 땅속 줄무늬와 할머니의 편지 12통을 읽습니다. 편지는 위에서부터 나와서, 가장 나중에 쓴 편지가 가장 먼저 닿습니다.</li>
+        <li><strong>2부 「접힘」 · 접는다</strong> — 2036년 가을. 집 밑 땅이 보존 구역으로 정해진 날, 서쪽 능선 너머에서 낮은 기계 소리가 시작됩니다. 땅을 접어 깊이 묻힌 것을 가까이 끌어올립니다.</li>
+        <li><strong>3부 「펼침」 · 펼친다</strong> — 2037년 봄. 아래가 위로 뒤집힌 땅 12필지를 하나씩 다시 펴서 읽고, 그 땅에서 나온 물건을 그 땅을 판 집에 보여 줍니다.</li>
+      </ul>
+      <h3>오려 만든 종이 세계</h3>
+      <p>땅도, 마을도, 사람도 모두 찢고 오려 겹친 종이입니다. 가까이 당겨 볼수록 종이 섬유와 못 자국, 작은 결정이 새로 보입니다.</p>
+      <h3>특징</h3>
+      <ul>
+        <li>긴 대사 대신 편지와 손님의 한마디로 쌓이는 이야기. 편지는 모두 사실입니다.</li>
+        <li>심고, 감고, 판다 — 광맥을 직접 만들어 캐는 채굴.</li>
+        <li>이야기가 나아갈수록 장비와 일손이 늘어 점점 시원해지는 굴착.</li>
+        <li>잔잔한 피아노 음악. 광석이 나오면 피아노 건반이 울립니다.</li>
+        <li>등장인물 음성, 20개 언어의 인터페이스와 자막.</li>
+        <li>글자 &#x27;아주 크게&#x27;, 움직임 줄이기, 화면 흔들림 끄기. 16:9·16:10·21:9 지원.</li>
+      </ul>
+    </section>
+
+    <section class="card copy" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>Reply to the email you received, or Discord <a class="link" href="https://discord.gg/fx8krk47Us" target="_blank" rel="noopener">discord.gg/fx8krk47Us</a>.</p>
+      <div class="row" style="margin-top:14px">
+        <a class="btn" href="https://store.steampowered.com/app/5616970/?utm_source=press&amp;utm_medium=presskit&amp;utm_campaign=beta100" target="_blank" rel="noopener">Wishlist on Steam</a>
+        <a class="btn btn--light" href="assets/presskit/deepfold_presskit.zip" download>Download ZIP (12 MB)</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand"><img class="mark" src="img/logo-mark.svg" width="28" height="28" alt=""><span><span>MinGongbang Games</span><small>MINGONGBANG GAMES</small></span></span>
+        <p>Indie game studio. Soul Saver · Deepfold: One Day Deep</p>
+      </div>
+      <div class="foot-col">
+        <h4>GAMES</h4>
+        <ul>
+          <li><a href="index.html#deepfold">Deepfold: One Day Deep</a></li>
+          <li><a href="index.html#soulsaver">Soul Saver</a></li>
+          <li><a href="download.html">Download</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>LINKS</h4>
+        <ul>
+          <li><a href="https://store.steampowered.com/app/5616970/?utm_source=press&amp;utm_medium=presskit&amp;utm_campaign=beta100" target="_blank" rel="noopener">Deepfold · Steam</a></li>
+          <li><a href="https://store.steampowered.com/app/5328770/" target="_blank" rel="noopener">Soul Saver · Steam</a></li>
+          <li><a href="https://discord.gg/fx8krk47Us" target="_blank" rel="noopener">Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 MinGongbang Games. All rights reserved.</span>
+      <span class="foot-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></span>
+      <span>Steam and the Steam logo are trademarks of Valve Corporation.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/config.js?v=2"></script>
+<script src="js/site.js?v=8" defer></script>
+</body>
+</html>
