@@ -17,9 +17,9 @@ window.MG_DOWNLOADS = [
     "platform": "Windows 64-bit",
     "lock": {
       "iter": 250000,
-      "salt": "TXNYoONF9G1yuUK+SitYWg==",
-      "iv": "picx/76UoTcIJ2D6",
-      "ct": "bCleRRg6HBb4EX/mUemHtqCUZY3wZ+LMlCj5AphZ2npeQ53mAhu2SfFNyHw0bwTekHpR3apAGQDTSwAkBZvIXu+TnDfb8GzwOLvBt2kCBKlf41StMcWcnZpK55h2gSv24P/wpPecGBvFXaxQ1tdBBryPMvQzoavbMHa6kS1DbcX81g=="
+      "salt": "k3Dm9iEPKQlbN++avWJ1Og==",
+      "iv": "JvceuLM0PxzLi9tx",
+      "ct": "dhO3Wy786Zt03Mysc66owWXBtWbgtc7viATXjdVglJWj5x8Si0jpkLaoP/nQpNt1oL53YbN6/bJ4jaC/CUZhgUrmAqTSSGRFuEgryNBT1zya+ZKUdFo2MgQq0mpuAem0CVY3ynZ+G4MvdrJArzGuAfBGIt90qboYUNR7OF9HOz15vQ=="
     }
   },
   {
