@@ -12,14 +12,14 @@ window.MG_DOWNLOADS = [
     "img": "img/mr_wide-720.webp",
     "imgAlt": "달에 밧줄을 건 바퀴와 물이 빠진 갯벌",
     "imgAltEn": "A winch roped to the moon above the drained mudflat",
-    "version": "2026-12-05 (ea35c9a)",
+    "version": "2026-12-05 (912f4b6)",
     "size": "84 MB",
     "platform": "Windows 64-bit",
     "lock": {
       "iter": 250000,
-      "salt": "vaZMa6Ev44S05+GEc0t6XQ==",
-      "iv": "hoEm5aGI40wjdZaQ",
-      "ct": "EkH2eH+gYR7gMfiT/eoS88otG0sipdskQAbTrk/xN+5L1NXcN7i3c9+4SbdQk8lREyE6eMMl+YmftxasDg1W0H/fX/tVg//AtPM/TtFH77DKXVCMf/O7Qz+dmEUL6Hunyg8vUTdngeD9kM4izgNwcL5v+zferc+Ef2vktqgwW2ZL/w=="
+      "salt": "AL2XdxY3sr4KQwIy3Fx+HQ==",
+      "iv": "Nw4+/k/LFa4U514E",
+      "ct": "TiXarucqFZeJJfx+vMpD4AXZO0whYpEuSeOW21mNKYNnYCl3Jx1NiaUsklBVObN6bPg8aPp0Kxa2g6BK47TOuyOMiGpMfj53BOmBs8wnm4AO2iFJhqGBi0aA1AVPG8b8er2rSzq7uAzg9UJfZEz191Ll5UGDkHBSO6zjDvsiqBrrbg=="
     }
   },
   {
