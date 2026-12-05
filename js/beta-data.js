@@ -23,6 +23,27 @@ window.MG_DOWNLOADS = [
     }
   },
   {
+    "id": "hanal",
+    "title": "한 알 (가제)",
+    "titleEn": "One Marble (working title)",
+    "sub": "방을 캐고 키워 구슬 한 알에 담는 1인칭 3D 게임",
+    "subEn": "Dig and grow a room, then press it into a single marble: a first-person 3D game",
+    "tag": "베타 테스트",
+    "tagEn": "Beta test",
+    "img": "img/hn_wide-720.webp",
+    "imgAlt": "햇살이 드는 오두막 방과 창밖의 산",
+    "imgAltEn": "A sunlit cabin room with mountains outside the window",
+    "version": "2026-12-05 · 시험판 0.1",
+    "platform": "Windows 64-bit",
+    "lock": {
+      "iter": 250000,
+      "salt": "zksVZ8x5p/Zz/XrYZ0ybDw==",
+      "iv": "+67Bcdff/KlwC1wc",
+      "ct": "AOozj/k6aaJP80Zs0Dg6ck//eX8/unutmk6EbJBu7PyhJ0sONdPFWcsGtJXLvPdWFwxjbjPuDayrib7aT7f1VwkouCs+bNGdqp05QXSGqgcCix0cq//LNvbGbOT7NjC5cxznMTqQLeT+K8DQIfp/UE9NqD21yvNhSa1ZOB3Lb4qwznlLrhbOyXObTh4inRZMgxEwQezjC9baEWaLzFfrKJaBQkWPQExnzKfG2S3YuGkYHaxd0S8g5gZDOToK3e9BLh3bqgReURvrNaSjwCG24wijhSltQqb3oTXtQUmza+tc7G+MqvzQj6hC+lrsBD49OLqjqewEi8GggPgCyKAHNdaGt3xfAptJrMptkljttIrzuRjy8dwARDknj05Jp9s5YCJnzkhmsGXq"
+    },
+    "size": "105 MB"
+  },
+  {
     "id": "deepfold",
     "title": "Deepfold: One Day Deep",
     "titleEn": "Deepfold: One Day Deep",
