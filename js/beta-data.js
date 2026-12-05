@@ -33,13 +33,13 @@ window.MG_DOWNLOADS = [
     "img": "img/hn_wide-720.webp",
     "imgAlt": "햇살이 드는 오두막 방과 창밖의 산",
     "imgAltEn": "A sunlit cabin room with mountains outside the window",
-    "version": "2026-12-05 · 시험판 0.1",
+    "version": "2026-12-05 · 시험판 0.1.1",
     "platform": "Windows 64-bit",
     "lock": {
       "iter": 250000,
-      "salt": "zksVZ8x5p/Zz/XrYZ0ybDw==",
-      "iv": "+67Bcdff/KlwC1wc",
-      "ct": "AOozj/k6aaJP80Zs0Dg6ck//eX8/unutmk6EbJBu7PyhJ0sONdPFWcsGtJXLvPdWFwxjbjPuDayrib7aT7f1VwkouCs+bNGdqp05QXSGqgcCix0cq//LNvbGbOT7NjC5cxznMTqQLeT+K8DQIfp/UE9NqD21yvNhSa1ZOB3Lb4qwznlLrhbOyXObTh4inRZMgxEwQezjC9baEWaLzFfrKJaBQkWPQExnzKfG2S3YuGkYHaxd0S8g5gZDOToK3e9BLh3bqgReURvrNaSjwCG24wijhSltQqb3oTXtQUmza+tc7G+MqvzQj6hC+lrsBD49OLqjqewEi8GggPgCyKAHNdaGt3xfAptJrMptkljttIrzuRjy8dwARDknj05Jp9s5YCJnzkhmsGXq"
+      "salt": "/SWCsRssReZ1XzygSldbyw==",
+      "iv": "GGNUnAbsSDUz1RAC",
+      "ct": "iCtdX4LQD8Kl4fbC+j18k18eWRyeuVo2k7HXeOIjqmLnwDjFtKk+MV3DPiL8ccABzOM52ShzLnpiSYJwUZKwWYnASskJ8S2dHWmoOfk+pH3ZGaZTLz8JHI66ceR8POHDWot2rslf46V1CyCsfaWpg5GOB+q5nrddlfW3bG4Broq1sD1LcjtpyiZcEjHCt9FHeGlqhuucH+dK92Ocf6RFkIE5AhRsJ3UcvBEWhu8rkgmWki8WNOphlMWEbLnIkymRwSKj/EFvqD81lalErkT1rGDBD8XxYgQHtSjnhuW2KU+Yi72JVoLGMoWObvknclZKcXwvVXJHpwegLqsHlXbZUb5Xo5rExAkmWHVP+ypiR1f+UbuICQ3oMYDuKuzGR5+p1JjI4IB5xBX9"
     },
     "size": "105 MB"
   },
