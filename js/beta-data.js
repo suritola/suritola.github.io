@@ -54,14 +54,14 @@ window.MG_DOWNLOADS = [
     "img": "img/keyart_1280-720.webp",
     "imgAlt": "노을 진 폐광촌 노을재와 권양탑",
     "imgAltEn": "The old mining town of Noeuljae at sunset, with its headframe",
-    "version": "2026-12-04 · v1.0.2 Beta",
+    "version": "2026-12-08 · v1.0.3 Beta",
     "size": "752 MB",
     "platform": "Windows 64-bit",
     "lock": {
       "iter": 250000,
-      "salt": "lgnbw+OL2f1VrqBOgKgULQ==",
-      "iv": "601jUU1ALUPeVWCG",
-      "ct": "b0QOh2tLHdyZ/iCNFbW4YMNzASVqZyx12MLjIZWtex0mtr0npwkOcxoHYuaypXD+GVTz77Yy1ygACrTP5C/RJLsWI9l55MEslspqdDkrnutru94F1Z6VZUW5w7puOYiddKmm2LeQH3TDKtA0Fly9pb3zMOklbYFCjsEybz4wVJPeqmiyFq81WdfMDEwh8P5whBu2bQe1UjKVWudzo2E3NEc+Is6mKGcmgQ7jWq8sK8ITTLPwaWQtwBXmbL1SyeutikTeuZKRBGWOvsDcWHJi5oudn4vrobI3GR9f5CCwmH+lFvByLEclajPZoeiHHdhAnsqBYsFGzs8L2JfL0zwz97oyHPgxjy8/cH1DIH0Mov+OFv92r5vRzIJa8ieXsIp4O29fl6b3iMQuQ7rgE+kiZKa8+3rXPh26PwQCmIXAn1wos6q93aWwtlHcOZUXjZd4Pb7VNAV8pWdKiSmpg9ZFDpiDNj38+oij+xpa5zkCPToyLAWBgvSVgoyWC3gs0xkLBsWuz+Ub64Jo+X23s3omRa1GpDSdbRZDCC3zUKq6W0UFfxZm7d1Z602m45qvITMlyRsnFm86cyzKiuG2rH+t4abxKHcPjKYJN91GXj4XmGOl90xK9KqmmNQWnP9gxtl4gy+QRkRxcvgIRVjgiKWYB7ltKwArKgGd0lEf4EwxTg6Xuphl8GTY/GHT2eXsXIyFirqYW8nncfYrcrDUvBbmmS8kBfRRQbfFEJxi728exBMpBMLy7qwb+EVORAN/S4wQ8rR+fIvyRhJ7bJDtBUP3L8n6BTRk3u7bG19xSDF3lMEba2MgsbpAB5q5SHGZ5Wm7cNzqlkwnwtu2O4qtVSgMzIJuajrcWm1n/dLV3lwGDeW6fRHTZj5yYKODjhZ4GiRH456GjeXeTh5Qu9yrGu1AoLZRMeqfyB/IrG1/zcEBR0Xz5NpIN7+PZ3FwUkF07kYru3HWDoXEL0i/m5fJoksFY91ahD56xhFuhfDR0zflSQj+TL4xMmhlDbAt1yMRPV6kx92q0EWnRBILVlrq3SXmE7u2fnDpNo8i/hN0NUo5JT4lYVRl2a9cIn2Qi83I1uMQdigdjjyu2adNrSaWCXhSOFfbg+BuN6PvUWyG13nUDkCs2pdUJBQ0S63DJ1y2Yvz4QG/J7BpfUXVSjS9iV/JeSVkIwRv0GzKIQrWVnvGTdnukPGyiPd0jUwVT/t+G5icZp17yUrd9N/7TQyuEc0q9+tUxhW9bCgsXnvVThbLpcB0FudeYLRMK4im/+DE5HeJwvazvfFNmf9JYuRfcvUu31XxNpWa61Bvydua4CbuR"
+      "salt": "Gss/H8NSayplGeWcA/5fCA==",
+      "iv": "UFVA+LqaguTAyRyH",
+      "ct": "aOpesRyWTQX8Li8FjlhcRqBqu1O0e0nm5J4NkQuEKG/FhAipbTQPYy3nzFcRt6d8WW3bHeTJAmkHNvS0D6gZpjCYdy55zASiNRk12hiKvIaH0FUrXjkbF6R6oCR7Sa1inwdjV3CowNOAV2t1YhGfAvbP89l2Wj00Fgw3bHYMfFtnlh+Px77RulxILsiaQTVR7bnSraeivjApKO/DLap6GR9E/2I2MvgnokvYX6/lFKkqdKKBy21FUwBjLuCTgPemGP/GHP/QLdry8jLxvcIDOxPzMC+GO6TWCtr7xKZMfETIYqtJII5dwKnQuuC21+oGQao9gPv5sARNV83d25W6EnLN/EVyUiimRUt/6eufTUHB19YEoNFuCPfFpKD7IRyI1iHfZERObckoqVLtnCEwK29E5w7CGj9vkS4qnzkCq1j5y9hV+YwSsDI9dC5JCqAb3KszHr8EOhi4NiXj3zpmJWFwi8k4wQO9S2OOYeCIg49GpNuzLUq/CjInssRdXhOUfrYrc2jEm8+egJ7q3pUSTL819SjCZ0cZjOQ2xnly2PlyMiE77M9Cgy69YxDkfV9b+SpfGkgl2aKgyWCeg4O23M0Uw2XxZhj3e47eAQAon8le2+8iy/FJrzhWZuOohC8OWIpbKHyvUG9if2nR04YOF2gSBb09gKjZX6NPzURhqzrdVEJN6xEMVNNmssHwlsnpVLcgwRDwt8fdiMuaSX33eFtNPUbfCbeDRoRnU9VifHxjNYWPWDUbgQqhuo7T3WFtcps7jZJbXAR/pxFbDBbV84w7eJBy3/8YMSnQkJiTkXYSbuzRvRJwlU49NLp2L65V5A1vWDzZN7xYrX2Mz24tHWM19oo9To+NHt9R/EuPqwXkcjcy9rOgLFnYuTVEhoTbQ+pJCLdmB1ZtvkE4rKJBFSat3OahNGUmKHADMX5Dm93GKgWl9vSFklRX6+7GZp83FnjOotRpPUSPnYsLlukiZYsQqXwq9ocf3BCQPruaBHUr2ijYycB/d3ouhV1vb8HetlnEVyKyG1ic3eERDrjPYxHB4u9KZYuwO7nkuhXG9saCju+8Fe9fpkUHXbTOpQFxAwz1Nu39/9XTxlziCaAwJle/PCFmYxjxTBZbMPP5a4CmkoRVThnv6ILU7y7cRAnX9/6jqyC5/G1ky/gnPXqkFdy6LJGUEZZYB5tzC1JGQUriVVvyQlwwnyDKr9iWPYlS/Zs9JhWwBiY7+WtEFSpjL30YyPatwbfkVIL1huJRJbfZUgJ3ywl9Oco7krn+fdeTHJuE8cklYJfA8MuQd1LEuZVTh/llCZ3Js9iRx67A"
     }
   },
   {
