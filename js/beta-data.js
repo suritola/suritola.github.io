@@ -31,6 +31,16 @@ window.MG_DOWNLOADS = [
         },
         "version": "2026-12-10 (401a550)",
         "size": "101 MB"
+      },
+      "linux": {
+        "lock": {
+          "iter": 250000,
+          "salt": "iWpmpuu+toDVu7gm2bZLTQ==",
+          "iv": "Mdyxh21UiJgS4Nd9",
+          "ct": "zLB4IBMtsesWojVVsNYdoQbwqwvRUNmoI8xRhFQHVk2TYZigKvQIF+vAHEICVNozdmZGQfTa+JmTLSyvGKjE4Dl4UDgRRSa9at/wRh81dFrrnh/CEAaNyuAH9uY6fFJalvnquofCrXvN3/G6U8DiJ8/00iSRF+4EtdvDn70oB8aQ9qyBag4imTp6BiygLSXJOU3IWcqaOQx/bvoTBnOWpMJUVYPbsqZw7kmEiiyK6CsopQy0UBrhF5ZlCqU57LM="
+        },
+        "version": "2026-12-10 (401a550)",
+        "size": "91 MB"
       }
     }
   },
