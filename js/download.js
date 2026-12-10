@@ -21,6 +21,15 @@
     for (var i = 0; i < games.length; i++) if (games[i].id === id) return games[i];
     return null;
   }
+  // 맥·리눅스 판(game.more[os])은 게임 정보에 그 판의 잠금·버전·크기를 덮어쓴 객체로 다룬다
+  var OS = { mac: 'macOS', linux: 'Linux' };
+  function variant(g, os) {
+    if (!g || !os) return g;
+    var o = g.more && g.more[os];
+    if (!o || !o.lock) return null;
+    return Object.assign({}, g, o, { os: os, platform: OS[os] });
+  }
+  function key(g) { return g.os ? g.id + '/' + g.os : g.id; }
   function meta(g) {
     return [g.version && t('버전 ', 'Version ') + g.version, g.size, g.platform].filter(Boolean).map(esc).join(' · ');
   }
@@ -33,7 +42,12 @@
   }
 
   function card(g) {
-    var action = g.lock
+    var more = Object.keys(OS).filter(function (os) { return variant(g, os); });
+    var action = g.lock && more.length
+      ? '<a class="btn" href="#get/' + esc(g.id) + '">Windows</a>' + more.map(function (os) {
+          return '<a class="btn btn--light" href="#get/' + esc(g.id) + '/' + os + '">' + OS[os] + '</a>';
+        }).join('')
+      : g.lock
       ? '<a class="btn" href="#get/' + esc(g.id) + '">' + t('다운로드', 'Download') + '</a>'
       : g.href
         ? '<a class="btn btn--light" href="' + esc(g.href) + '" target="_blank" rel="noopener">' + t('Steam에서 다운로드', 'Download on Steam') + '</a>'
@@ -117,7 +131,7 @@
 
   function fetchParts(g, inside) {
     busy = true;
-    if (history.replaceState) history.replaceState(null, '', '#done/' + g.id);
+    if (history.replaceState) history.replaceState(null, '', '#done/' + key(g));
     var total = inside.bytes || 0, got = 0, blobs = [], i = 0;
     view.innerHTML =
       backLink() +
@@ -170,6 +184,18 @@
       });
   }
 
+  function steps(g) {
+    if (g.os === 'mac') return (
+      '<li>' + t('처음 한 번만 「처음_실행.command」를 오른쪽 클릭(control+클릭) → "열기" → "열기"를 누릅니다. 게임이 켜집니다.', 'The first time only, right-click (control-click) "처음_실행.command" (First run) → "Open" → "Open". The game starts.') + '</li>' +
+      '<li>' + t('다음부터는 앱을 그냥 두 번 눌러 실행합니다.', 'After that, just double-click the app.') + '</li>' +
+      '<li>' + t('그래도 막히면 시스템 설정 → 개인정보 보호 및 보안 → 맨 아래 "그래도 열기"를 누릅니다.', 'If it is still blocked, open System Settings → Privacy & Security and choose "Open Anyway" at the bottom.') + '</li>');
+    if (g.os === 'linux') return (
+      '<li>' + t('폴더 안의 실행 파일(.x86_64)을 실행합니다. 실행되지 않으면 터미널에서 chmod +x 로 실행 권한을 줍니다.', 'Run the .x86_64 file inside the folder. If it does not start, make it executable with chmod +x in a terminal.') + '</li>');
+    return (
+      '<li>' + t('폴더 안의 실행 파일(.exe)을 실행합니다.', 'Run the .exe inside the folder.') + '</li>' +
+      '<li>' + t('Windows가 "PC 보호" 창을 띄우면 "추가 정보" → "실행"을 누릅니다.', 'If Windows shows "Windows protected your PC", choose "More info" → "Run anyway".') + '</li>');
+  }
+
   function start(g, url, now, file) {
     view.innerHTML =
       '<p><a class="link dl-back" href="#">' + t('← 다운로드 목록', '← All downloads') + '</a></p>' +
@@ -179,19 +205,18 @@
       '<p>' + t('시작되지 않으면 ', 'If it does not start, ') + '<a class="link" id="dlLink" href="' + esc(url) + '" rel="noopener"' + (file ? ' download="' + esc(file) + '"' : '') + '>' + t('여기를 누르세요', 'click here') + '</a></p>' +
       '<ol class="dl-steps">' +
       '<li>' + t('받은 zip 파일의 압축을 풉니다.', 'Unzip the file you downloaded.') + '</li>' +
-      '<li>' + t('폴더 안의 실행 파일(.exe)을 실행합니다.', 'Run the .exe inside the folder.') + '</li>' +
-      '<li>' + t('Windows가 "PC 보호" 창을 띄우면 "추가 정보" → "실행"을 누릅니다.', 'If Windows shows "Windows protected your PC", choose "More info" → "Run anyway".') + '</li>' +
+      steps(g) +
       '</ol></div>';
     // 새로 고침해도 다시 받지 않게, 주소는 받은 뒤 화면으로 바꿔 둔다
-    if (history.replaceState) history.replaceState(null, '', '#done/' + g.id);
+    if (history.replaceState) history.replaceState(null, '', '#done/' + key(g));
     if (now) document.getElementById('dlLink').click();
   }
 
   // ---------- 화면 고르기 ----------
   function route() {
     if (busy) return;
-    var m = /^#(get|done)\/(.+)$/.exec(location.hash);
-    var g = m ? find(decodeURIComponent(m[2])) : null;
+    var m = /^#(get|done)\/([^/]+)(?:\/(mac|linux))?$/.exec(location.hash);
+    var g = m ? variant(find(decodeURIComponent(m[2])), m[3]) : null;
     if (!g || !g.lock) return list();
     var code = savedCode();
     if (!code) return keyScreen(g);

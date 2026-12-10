@@ -6,8 +6,8 @@
 .dl-body h2{margin:0;font-size:1.35rem}
 .dl-body p{margin:0}
 .dl-meta{color:var(--ink-2);font-size:.9rem}
-.dl-actions{margin-top:auto;padding-top:8px}
-.dl-actions .btn{width:100%}
+.dl-actions{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:8px}
+.dl-actions .btn{flex:1 1 0;min-width:96px;justify-content:center}
 .dl-note{margin-top:24px}
 .tag--beta{background:var(--df-brick)}
 .dl-back{display:inline-block;margin-bottom:14px}

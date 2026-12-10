@@ -5,6 +5,7 @@
 // 쓰는 법(코드는 저장소에 남기지 않는다. 환경 변수나 인자로만 넘긴다):
 //   MG_BETA_CODE=BETA-XXXX-XXXX node tools/beta_add.mjs set moonrope --url <받기 링크> [--version 2026-11-17] [--size "66 MB"]
 //   (100MB 가 넘는 빌드: --parts <조각1 링크>,<조각2 링크>,... --file <저장할 zip 이름> --bytes <전체 바이트 수>. 다운로드 페이지가 조각을 받아 하나로 합친다)
+//   --os mac|linux 를 붙이면 그 게임의 맥·리눅스 판(game.more[os])을 잠근다. 없으면 Windows 판.
 //   node tools/beta_add.mjs rekey --old BETA-AAAA-AAAA --new BETA-BBBB-BBBB   (모든 게임을 새 코드로 다시 잠근다)
 //   node tools/beta_add.mjs check --code BETA-XXXX-XXXX                       (코드로 무엇이 열리는지 본다)
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -36,6 +37,16 @@ function save(d) {
   writeFileSync(dataPath, d.head + JSON.stringify(d.list, null, 2) + d.tail);
 }
 
+// 잠금이 붙은 곳 전부: [이름, lock 을 가진 객체]. Windows 판은 게임 자체, 맥·리눅스 판은 game.more[os]
+function locks() {
+  const out = [];
+  for (const g of d.list) {
+    if (g.lock) out.push([g.id, g]);
+    for (const [os, o] of Object.entries(g.more || {})) if (o.lock) out.push([g.id + ' ' + os, o]);
+  }
+  return out;
+}
+
 const a = args(process.argv.slice(2));
 const cmd = a._[0];
 const d = load();
@@ -52,34 +63,41 @@ if (cmd === 'set') {
   const inside = a.parts
     ? { parts: a.parts.split(',').map((s) => s.trim()).filter(Boolean), file: a.file, bytes: Number(a.bytes) || 0 }
     : { url: a.url };
-  game.lock = await beta.seal(inside, code);
-  if (a.version) game.version = a.version;
-  if (a.size) game.size = a.size;
-  delete game.href;
+  const lock = await beta.seal(inside, code);
+  if (a.os) {
+    game.more = game.more || {};
+    const o = (game.more[a.os] = game.more[a.os] || {});
+    o.lock = lock;
+    if (a.version) o.version = a.version;
+    if (a.size) o.size = a.size;
+  } else {
+    game.lock = lock;
+    if (a.version) game.version = a.version;
+    if (a.size) game.size = a.size;
+    delete game.href;
+  }
   save(d);
-  console.log('잠금: ' + id + ' (' + (game.version || '') + ')');
+  console.log('잠금: ' + id + (a.os ? ' ' + a.os : '') + ' (' + (game.version || '') + ')');
 } else if (cmd === 'rekey') {
   if (!a.old || !a.new) {
     console.error('쓰는 법: node tools/beta_add.mjs rekey --old <지금 코드> --new <새 코드>');
     process.exit(1);
   }
-  for (const g of d.list) {
-    if (!g.lock) continue;
-    const inside = await beta.open(g.lock, a.old);
+  for (const [name, holder] of locks()) {
+    const inside = await beta.open(holder.lock, a.old);
     if (!inside) {
-      console.error(g.id + ': 지금 코드로 열리지 않는다. 아무것도 바꾸지 않았다.');
+      console.error(name + ': 지금 코드로 열리지 않는다. 아무것도 바꾸지 않았다.');
       process.exit(1);
     }
-    g.lock = await beta.seal(inside, a.new);
+    holder.lock = await beta.seal(inside, a.new);
   }
   save(d);
   console.log('새 코드로 다시 잠갔다: ' + d.list.filter((g) => g.lock).map((g) => g.id).join(', '));
 } else if (cmd === 'check') {
   const code = a.code || process.env.MG_BETA_CODE;
-  for (const g of d.list) {
-    if (!g.lock) continue;
-    const inside = await beta.open(g.lock, code);
-    console.log(g.id + ': ' + (inside ? '열림 ' + (inside.url || inside.parts.length + '조각 ' + inside.file) : '열리지 않음'));
+  for (const [name, holder] of locks()) {
+    const inside = await beta.open(holder.lock, code);
+    console.log(name + ': ' + (inside ? '열림 ' + (inside.url || inside.parts.length + '조각 ' + inside.file) : '열리지 않음'));
   }
 } else {
   console.error('명령: set | rekey | check (파일 맨 위의 쓰는 법 참고)');
