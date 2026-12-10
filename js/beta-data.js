@@ -74,6 +74,16 @@ window.MG_DOWNLOADS = [
         },
         "version": "2026-12-10 · 시험판 0.6 이후(2c9f9fc)",
         "size": "196 MB"
+      },
+      "linux": {
+        "lock": {
+          "iter": 250000,
+          "salt": "qbRygnXtA+5IR9io5DAhgg==",
+          "iv": "S+mJhqzMySyZalCI",
+          "ct": "nYjgR2qd7lhLPsyRPIQ8fevOahINmLR6JTsRCR+/wGgyW3yf3CHIy37ecIJBTsxpKWp8g6QY4+GYVHHXAsgpTRQ7icz3EvOXUDsIy3OcBcSR9neOqjLYNULFpDAXPq94megqgvw9bUBfbgkwQph882TpeYqgDQ1ibf0HIDR+fNhHMS+TRBRYQxmAwZaApCPsNKQXFTe5kebKJuGQf4CV/3mjEvjDO6tMT72q7VEtSvmJCcVECHc6Dzevr4L+5D2OmW2nBKUZCUWdDenkSfUy1vCi+/ZPf9aXwkJ4NPgaJl3Wfiuv7zm43HDiaWdb4UguAOPpKh5nat++M5M8tyM3+E4ajBwaBXHqfHRIO9vITf7TWquYGdDg9VFGBjwE9qYEV0Mv1FrwathQ"
+        },
+        "version": "2026-12-10 · 시험판 0.6 이후(2c9f9fc)",
+        "size": "185 MB"
       }
     }
   },
