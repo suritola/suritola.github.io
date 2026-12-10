@@ -63,7 +63,19 @@ window.MG_DOWNLOADS = [
       "iv": "onZJp7LqmbRctBwB",
       "ct": "urduugyTP2NUVmhoFHK5JTNcLSAeYU3X/6KC7AyTxY86DmKbzBpfYCnvQfNIwmgJZkNZ7GCTXDq/G+4Q+0R9O24Oaxg9kZMvDaMNYukTj5lpa8lecJXfMOYdklw+lFU9A8U3bZCpCGxgyr3mCDn9TQFh80MTIqr74PA0La1Mr2kQmY/hP1V+n6qkyzFzePOQVoWV1GnAVF6q4omourumcJucV14npdkQ2zqxauGHIN2DWA5az39kbCiCF0BQdY84vikbOedcS2iBNyMUtHO7/17yWuxbLXyfyGLwm79bss7cyWJHcZljcc1Hsz3U++8hZRyUr4FKqC06Gj+Jvv54VFHZjZCB9jflWvoo80cTJj96FoKms5Ml78yLdxSlFhJq6ABqdHz+Ilfw"
     },
-    "size": "178 MB"
+    "size": "178 MB",
+    "more": {
+      "mac": {
+        "lock": {
+          "iter": 250000,
+          "salt": "xEAGj0AtXH8C0+K3wgOKHA==",
+          "iv": "UHSRqzx/WpZ5Fj60",
+          "ct": "A63b0rU2wlFmoGacv+m1AAzo8nIUkKiZvA4Iab2ZX4KUhb89Rfv5U/UE6nT+qXhhWor2TyTXg/BSCqmbVyZTdmC6u9MlYbOE3Yaq7mJufJY4WKbDjvc/K9ayMk31weVKYSxE1v13Ddl5coW8eLGYwIFZVppfTmF7xRhbtT5y8VAYplWksS7EraUNH+/ZCcUA42mBU8BcS9qZfnFCPEKSYHGJhe/UhARLkUjLqvmYPXydBb9pJd5DKT5JET+sjFmfsqWPYV+ubBCVlLzTyM2diPDl68Vdlhgn8XS1a0EFxmCMqNgtcuENgJns9X7VRhC2G1+OJAAmXNXPfirRL1kupJeVFAYFL5PFcq/3SSWEnkYWrVwaoTN/uAklqifCO+ltp87R"
+        },
+        "version": "2026-12-10 · 시험판 0.6 이후(2c9f9fc)",
+        "size": "196 MB"
+      }
+    }
   },
   {
     "id": "deepfold",
