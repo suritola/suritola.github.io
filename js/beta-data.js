@@ -117,6 +117,16 @@ window.MG_DOWNLOADS = [
         },
         "version": "2026-12-10 · v1.0.7 Beta",
         "size": "763 MB"
+      },
+      "linux": {
+        "lock": {
+          "iter": 250000,
+          "salt": "nG4rG1EuNdIFqF9SNofcjA==",
+          "iv": "1a+TEVA7KANJSKj3",
+          "ct": "BoyALs1ImQAsCKOhpy1ty1b5xTZBYYUj61UDgvDcX+sVU8MVWwa5gdHc7xEwaWeCZa3cZZqZMXPAU46JicHF9SQ3F3Tw6TbxbeGkUWJiJLZ/15/Ji44/Vs9bjgn98UAwf22nILZz4e3PLVSmVnEGq0QPg6RGuESOOpP9D7DPEyegdhMEO/EEKJT/a+0jQQ++M5E/mGZoMcr0OYRjsaVqQmBfsvIpGYZ654asl23RJhpITgrs1pJUTvmCHJbjDBI+XBdE8cHXHRQ2CJqvsEmM5ujFwAGTlpGSujlX+FJ2YEsGFsZJ0kCzae8yQBJtyUE+yAHqKvqnn/XY+e25CutJVqHeOhdXDUZWZ5kwVwpNtq2xnNqk1AH7TZCBe4Qga2ujmV37cl/kHh2p8ipmo5APgbAwPXbWqnt/GwEp3AWRIEqWGm8ok2uTE3dZKKsgSQUvyYckxckwEvaekHtXrhoCZ0929997TMCtdmEtkeIN/W42+HznOcgpH/IVn5FHBgQP/r/CdgS255bub3Ih8+klhLymEMM95KP1jHuHVr8eRxpR1C60mXFLmydKXNXDkX52bBiKdycdTsxkcWPO2KH7FjEuXTrOS+wynej4Svy0k94iqsvOu+zj4ls993o9RutZtF++jCydF71j6jn2UU+zp464zHbHJ6TqDqeYf4esuVEGZz1RxNYs0wWZFdDdnvaV8Ol5P2hC3tJPgd8exkGDxZAPBVM4axpUutI/8BTNknjp3sf9HHYZsdjhGE97btHUiSIby3E4C22Fw8D9s06TthotGttyeqhPR+4/q44k28u8/1PCHT0cIc6acTxX0xWf9G0PgT+4ZjPjsivzr70howKEvyGfDTu0/BZN3TkMcuBnR5mK9OllFi81/faPn9NMsBCuky7xmCOO7IYZKQxqbDRO9J4rVwIGpKZbQBWsooMjVhj74eWQxxT0KD+pxZQti/2EvhBApBeTZ7QF4Rfc1PqkoLNBbAIl0JFfjMzqYFy1DouiUfYnD/Ta3D93kgWese+M+oGSlsZYYx/LnTvLm+PwJ54vHKaF5BPpKNrko595IGsGVU7/idcTJH3Qj4376hEvtjLF2IR8dLqcwpxWpm0nfNlHXUYe9pN0vgMdY9K8B8fvkxx5HAGo93vzm6DiNyUWx02K9gwylWSDEGW9SJ3Oi62tWYBPhUVcMU9eW6UQkmE153n8icrbRQBrM5BxbfLlJMV9mcqSEvjNsDjPDr6ZXs0CVBXZBSiVDnFBsx5XEsR3Cix+diYKwX/RgShekECwR+IJ9vDx2uUTqBlJWZOuigjk0xNB21CwL+9U"
+        },
+        "version": "2026-12-10 · v1.0.7 Beta",
+        "size": "751 MB"
       }
     }
   },
