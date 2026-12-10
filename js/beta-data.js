@@ -20,6 +20,18 @@ window.MG_DOWNLOADS = [
       "salt": "3/thegvyl9v3DCz0rp9+Bg==",
       "iv": "8rlEi6rANF2bpDQC",
       "ct": "WHWAQdE1E0KpXQx5uLPZxgDpZAUiJD+iXAxMbaKGwnpIhluf9+jibvxs2mSyIhSvushQtaJV10FNQXp8IC+ISZPGAoT1J3LUfnYZzpjYSC62CmMxYonuAFlaBj3JUF9NdyzOTGn7xEkogoYHvN5FsW+c9C9OKWkLV4jPLtzhZP1IbQ=="
+    },
+    "more": {
+      "mac": {
+        "lock": {
+          "iter": 250000,
+          "salt": "ZqVZbf9x97lFc1cTFjgEyg==",
+          "iv": "GpgccVjfiW7hiyiy",
+          "ct": "v/4M6gn1Nh2l5nrjbY1mH8gUIwdsRkdncgpZPZ1JQKDS2AO/HGWSHwDTx/SmP3AX4xIb6jvZ3QSUp59zA+HylXGEVMJutPaMmW/AwEtRi98ycuYoC3DJNJPiVzjTj7qvXGtDmyXzeGCwLQFjKgxD/GEETBeVFw/VCZK4z48ot+xqEvhled6owx45e/9nk65mENOMkNphdrpQvp7ptdbtpE+FqbXB24gr+vRBSqdgBTPRwuAcLlSyu/CujpfrPZcqw20UngYAldiYVtrIOrWkGF7HGf8dSmyDHCANJnVtipJI8nOVNbmA1KPcouWKRAFDZqGJ7p941fIxcAals1AGQtVobtp+V3PujPpKp6KNZq6X0qlDuYi7K0qESlaZktiKZSy8kjQgZp9PowJh"
+        },
+        "version": "2026-12-10 (401a550)",
+        "size": "101 MB"
+      }
     }
   },
   {
