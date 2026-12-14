@@ -55,13 +55,13 @@ window.MG_DOWNLOADS = [
     "img": "img/hn_wide-720.webp",
     "imgAlt": "오두막 방 하나가 통째로 담긴 유리구슬",
     "imgAltEn": "A glass marble holding a whole cabin room",
-    "version": "2026-12-14 · 원작 구조 그래픽 손질판",
+    "version": "2026-12-14 · 원작 구조 그래픽 2차",
     "platform": "Windows 64-bit",
     "lock": {
       "iter": 250000,
-      "salt": "XkbXj+K5LVMzCRef0y507w==",
-      "iv": "MPFlHyIF0j16LQme",
-      "ct": "YHvICcfXWNfq1ku4Q4Qo/QZVwaIm1qZ5siw31hZMd0aYZLmGa6+J3rYzGO8yfpmTzsp9sKBcBxXUvD77H3KP1jVsZLB3fJjoGhXvBtsVOI9wjeNY09bswnsonTFXnMUSyH6amXohFTQt0HUV3XJY+MZZM6l0HROWolJtfzpu4lNc2TjKtqJUogx6oksDmUI9Jqjs7x26dIuQ5NnkbbFg0uvRXpRc7Tr06UgXK5VHQsOCN7hVMxqhuvDBJ8L/1bd11KMHRR2eT273HMyw+010usGKfFjuzjlA2atyqTzzyBiCyrH/qUNC5AtPGCpWdDDFnhoI4S2FBw7DiiHn3Yn0emyMdzaYuOqrdGlRigUM0sEnnbOvmtAKvcWmGMkqReJXqK52nUGxdBb7lsHx0heQOcYtJsqWMnTjQ2IUgAqLcQO4vD8XcQCxZXc/vn2VqVxDmYa+cuvOVzjimU0eeG5odkOALlseB/x5Vrvj34E3tZJFqZdtxDW2rgOGkLZ3larHDYAMguUsNS1zU+6Bl5Zi9s4s1eg2VEZA"
+      "salt": "ZUFVUfzRun4inSGvPSt59g==",
+      "iv": "CBjJDEW91Gzg9fNJ",
+      "ct": "N0BaLg1xl8syEWZHdW6qnEBhJOt7sNN/7+8CPuaDM9/af0CBY9bZEAcm6iISfPsYp0OB7xqj9Towyup7BlS0eKOP0a4otV+k1oQ1xfMObnaFjI/6/pXL8lJjHCtgMzwlzvyiZraDkrXAop/l0g26veYTM8zz/UK2h90kBPueHC4UvI5WINCFRW/rq9Izh6TXCjvMGOaAWKRmfDksMu4K/mT3wlg+NzioSYb3I4o+DYNCiUi0YidfiNlSDd56dYbi/EcsSdzKpYd2EMpfVfD0TnF0DYz0ri76bmUmWD2mltX9K6p1L9J7jBb+3A5u6nDlDVYnynMHtYa625P7zOLW/3Xqp7Q0XZJCDtWcpSEL6WOpJy+Xf04OXsPlkVe9/A38CJARIM/yCDb7CihraRkVCcGPSZoB0/c3H3cadh80qJFm7SEaiq2kmUCqfH8gfrJ2LI1WXvMleQt3WoP2ARhc7IFwEUfV3qkMLA4OEmb0Hk0EDdnCCkhk1tOjbe8a9b5wUBRFvhnB4ZXmJFUzFWACTnGeSJ56UNCy"
     },
     "size": "233 MB",
     "more": {
