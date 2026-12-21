@@ -55,15 +55,15 @@ window.MG_DOWNLOADS = [
     "img": "img/hn_wide-720.webp",
     "imgAlt": "별빛 보라 하늘 아래 섬 위 받침대에 놓인 나무 그루터기",
     "imgAltEn": "A tree stump on a stand on a floating island under a violet starry sky",
-    "version": "12-22 · 시험판 0.7.4",
+    "version": "12-22 · 시험판 0.7.5",
     "platform": "Windows 64-bit",
     "lock": {
       "iter": 250000,
-      "salt": "c87JlHxPyWvFUSLjfiKImA==",
-      "iv": "g/iemeCz//Y5dpN9",
-      "ct": "cKIxXglcUdM0nZFJnTbS9dosft0nJVa8u4qSV1aIW0mwYbekJ8vxlQnQix93ccOHVRS8Y9nt9zzI1nb1gL/MJlKUYYq3yGVUyqgO/Lo+BtyIlvPgS6cYdzvA4fz98GuLtUvmr5/5uXOhXovI0MojSAEXJ31fBKRufU6mvubUcLHRtyvg7pv5Nd8mywyC3KPHiE9Miwho0LiEBPlkaOnC7YY1thNg/Lfh6OQm4eneVYxXNpbz1SvSgQS9iLmOY1nivbEbsI+TTpgjzAfdrKWp0elsofi2dyLE4NEIQh93ZITpGWYml0bF2CS+SG66yve5PrrW1TXUodKfNJ5USSekTzMNnultjO+FxFAsZIlrtceNHuwbFlajNXLtG26uT5/vtcptKHDP3BVPeY62OdhdQCs8mohh6Ws2I9xSc4YHl6rzDh9v9Z2lsQ+V3zT5KBj1MJBPKbRpm4GDj4kM/tzHE+EwlLW3TIEQAPqgd/xyfRvN4picj2RlPDXdf5XdoppT7zntQ0238JJB7DYpkIrnVqZrSA7ZK2ylTm2Waqeb0cB97KpVOAiP4SlPBMSfw+VaQy8x2gEs//QVkjX1vz0kkg=="
+      "salt": "FKbVbELctd28yTOjDuydkQ==",
+      "iv": "iVZZG98PsI7Eowy6",
+      "ct": "LbsRdiGdrX1SeocxAI0tYiyeN0xa0FapyYWv5sLvNPOG+EXCMTL6Ga/hJE4DPwVzwZqLBU57lqDtaVQqNroQFL+t7Vb6GcMVEJEWCq5RDeJlo/cC5unvA659aSVe3sdwhN2xTh9eoH0ZTl3de7Zo82GEbn74fRU1JyKX8RY9uYHQbrDjDpqM5OcnGpe/TAZFqlwGAj3X2UK3JcCNNfTKKgqQHpF4vXW6UU2mwnA7Q3rqsTE9IcrCkcW6XZdGydL1FYXBaMPL2U0u/4R9xnve4Y8ZCZQ2tE1iVOt+8hiWvo3ixDaP/ML/CpFMSOmSaAhhurWiw6g2hyjhIBchsds7BpkH1BXg+u8HLiLMmTLppvG2XSwi3LFM4caTDVSMFC+afbkD6p6BEDLGOJPWoTjBJal9F4NXH5o5fUJbmEkv0leSUt1HOY0QOe4l1LUQBsmWn3z4NhBfYXczKAVYlf9F4csUogneHDSQmBlKDWONcSP8IqqYo60sASf7j9T15W7XHCGcL/YPXVW05EnhtZJKYTiRp93ojMQ6dSiw6fMkkef90ohmKeVmlGJkrYH1fIrFNJlG4kt74YTetzPfNa30Kw=="
     },
-    "size": "248 MB",
+    "size": "254 MB",
     "more": {
       "mac": {
         "lock": {
