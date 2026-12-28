@@ -55,13 +55,13 @@ window.MG_DOWNLOADS = [
     "img": "img/hn_wide-720.webp",
     "imgAlt": "별빛 보라 하늘 아래 섬 위 받침대에 놓인 나무 그루터기",
     "imgAltEn": "A tree stump on a stand on a floating island under a violet starry sky",
-    "version": "12-28 · 시험판 0.7.8",
+    "version": "12-28 · 시험판 0.8.0",
     "platform": "Windows 64-bit",
     "lock": {
       "iter": 250000,
-      "salt": "3RFUrJz8nTVPH3iGl3Mdpg==",
-      "iv": "ndk0KqiJUUCSTm56",
-      "ct": "kxXqviRHM4QqzxA9Lk7EslRlOo9wX9m5bhn0AYNvUVi9EFoXKbM4eqwCd/URmqE7Xhz6roNS3RA1DQdmVT8/dbgT74JwyXNL9MREysDuX8FjPff3uD4N5XtjWnjqd1zNV+XcbIhlXi0nw/7pJb6Cl1wVJwLVaPs9X+M02gSmbIWb1x3TgoW54L/RFlo0WX5Jkay+wuyOUFgXFCQwj+eOiIvmYuutZiPSeaEcUOO1v+Twj9P17UUVLqqAgCX2sqYTc0H1BHk3THXPaBtDTfgzw66rmuquM1qrdF0/5IIdVBpw6Lo6oIUiAVVEw0rC/tLSr4swnuD6davJqos96O7XLxlHcBeKvaMGiuu5H9bIwHVrwhhB7CvXVevCnPg7Yhh+rMrpLBST09HJDQ3/+sdHt5LVKAauWMXOJ8TK3zt/8VEdeJ+4LwBV"
+      "salt": "KT+TR9/Bi6HLI0er/r0yIQ==",
+      "iv": "QXfxftcCDDrU+XfC",
+      "ct": "+vQLEnu9pp2PIZY9wLeBcmM7MnbeiZVCCN5Ha5suvM5aLRmosHscFE0aOGySpyvdPTIDJel1TouYzrEIEHxzRWh4NFJPlx3rKsQIE43/gP75Wql/TazGpFid+g+Wx0rAYdAJYPoQxa/toYwY+WC0MGrEedYzV1iw160d3vUmQHQeZqwb2pGNgzk+2QSwAaNVVQ3PA1WJTyvz0r/98MozbuUUxKhEEuM2H2S1I8rLNj3URf0rqXOT2AhVurM985gC049Xrk4bt3Tc9b/D6D6qY6/J8J+QqF1dJaB0nbaM8TpXj1GHQ5SqFNoXJVHmoqhSdFreJEgOgvyId1EcT9+FH1FB6Esqzy1XJwKazGca38EoBNsl0haylu8wyMKkA7eWFgMBWGbvFQNW5YUp9Qa6582e1HI4w81ZkSPJqBGNBNpxx8pInpDpgTz0xGawWxmD1Bc/qhrI9z1103Kb2RG1h0m2QxonpQO5grcb6wlCFq8ZjI6wcyXfi2aVs3U3wl+l84YS/5wyNAlPxQjt7/a+dbyPie+NeS1ZdTPoK5J4nR82NdFOJMgXkUNw+BZAhgE822jK2yNGhr5wRyRZABn93N3VSDZyLt3TrMpvdJkQIQisLDKQO8O79pL2riaWZRuvN0SL67h2Sp1NbP3ebmmafQBLUAn+TLpAT6zT+hOvFP7RuoWgYsiFpwrfvR3e1/jCp+1YX+qu9Nv/w9VSoaISbz4Azdu+PGj5sRFOYh5WFy0HeFHf2/SkMxlefhsw68zx+pO3CPIghRt9f7IKGqGR4PoFjhfsIrBZ/41+6HGdq/TcZFH+Jb2G2MbioKEkp7qwm/tKrSwKHDXujeZjTyK1CiH9CLjJIOyX/AGcS+jM+OJNpd+kogEQDXt1Z+EYt2kNyVoMZpHyNjOFm47fqV/AJClb0B7HodbwTOVWN6kYhZE8I7isM1fQAQsCu7VLxyLraf2CmERgElRAVsu0gJj1A+AuGoWVwiKdnlydZhIkEEb/xE6OzKsmIEd8pZE8DVXLZYXNMH3mOYiNcPvT1/A/piDsjAVrB25pFInTFYOT1Jdbh6UCdmK0thyahA=="
     },
     "size": "122 MB",
     "more": {
