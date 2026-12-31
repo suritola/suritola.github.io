@@ -7,8 +7,6 @@
 .shorts-row figure { margin: 0; }
 .shorts-row figcaption { margin-top: 8px; text-align: center; }
 .news-cta { margin: 32px 0; text-align: center; }
-.dl-list { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
-.dl-list li { justify-content: space-between; }
 @media (max-width: 720px) { .shorts-row { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; } }
 .news-post .news__meta { display: flex; gap: 10px; align-items: center; }
 .admin-dl { margin-top: 32px; }
