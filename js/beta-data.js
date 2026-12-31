@@ -55,13 +55,13 @@ window.MG_DOWNLOADS = [
     "img": "img/hn_wide-720.webp",
     "imgAlt": "별빛 보라 하늘 아래 섬 위 받침대에 놓인 나무 그루터기",
     "imgAltEn": "A tree stump on a stand on a floating island under a violet starry sky",
-    "version": "2027-01-01 · 시험판 0.11.6",
+    "version": "2027-01-01 · 시험판 0.11.7",
     "platform": "Windows 64-bit",
     "lock": {
       "iter": 250000,
-      "salt": "UeM33LTY6a4T1qbHI3dF6g==",
-      "iv": "OAm6RpVBBP+DXCyu",
-      "ct": "kNEHlIm9m8uW36kdIc2ikDcUqdWxLvJLCfeOVtUigtLTeIBm1tcmtwU8u18qX7bqk8YCDaMl/3GnGwTCp1o+Cu4Mk4RAndibGyl2QPMTMHbwlq8AI9oXxLJrjoimkBHRinl/Pd0PmqbSNMA5bzdYbuotDNnInG8wPI2lFCOD/ENxnluYskYC5lbjGCZpVxe0c0RjMc3iXnsSLLIujkW2oZ0BqLUx3kSlJAvhf34/iTpTtR5RsRHsf4WjXiLLuGNm3TQ6WR4wOX1Dz3ieWQ/3o49qMW0jwI9nveqn2SnToR2NcNBLV9WSAHBM4hL/0HG2fmCVBTZtOgMjP+Wt0CNwEcLSX9BPMipjhIT3wNp9Is7xCEgZanfnzinUqSnKwozfY7WL/BVyzRZm7nUq3ymBQ2HH7a4aXydEpQ8C8M5kTZJEtcvnKrKvUhQ2NvLRpQuUE8r4ghR8VpIYhocMZB8MrI+E+RAdJqONtidob8UCFXQIcTWTvGjUJq8sKqGXk8fMqTSubHHYiy0ebLwHmkyCMmoeti5Uix2V3YYZtW9C98phgBNXaFF4dyXVQHxqe+zUXZ4udIEYvZCazzcBRsKOgbGZuhQ84ZHsTBekl1zb9ZFupVZWAtlIwgLdRKUJ+ofDzKlAD+Infxk6sU/TX1JhV/lxZX7ZXYUll8mlMjC8d+xLxlvC7nv0MjwGQ2Ari+9s+vPM/qefisrBUwr/VNdAiNLNC9qTu/k9JAT/ROt/Ov/HkKKgQfE+ewAWzhJGR64kEBSgxxf3tHRNFnQ6hUGPmIumaJ1pBoF6SEjBO8euLMRx+VN7Z7JhjRwIUfJRi5yzRMdeoekHYhc2jgMymxKU9anpsh1Yho4f21DZy8ePodpmSNYjflTKOSqZxIWNZiLSXBlacRr+UzPcXSGO8cwqqvcIbnQyHeAtdIQ67/LiA3eyJgoAMSBXTwSQliVUn/huGaAYSgULu6ex8SSmiELrOeYUX8swh/L3ErsN1YtlDN32Kf+ySMm+Qwq8Ta7rppyFPG2isZzah1/r9TRr3afGbhymlRVOJNq3FA9a9LhFNCl9BZJKRUQMQKtkaw=="
+      "salt": "vKWL/m72+mTGZ2UJbJodNg==",
+      "iv": "sYF96BYdc/w0q+sJ",
+      "ct": "gLsuKPSWLDVA5wonbq8InTMIutMbIQ3P5+plOiKNyTrNk4cXqTmIpHzXjHpD5HYRC+NTAsKVWy7l2NDGMhvT4XTImai85dI8FcuSp4721xuvFMtd2mz3duoKcGKrw2KSmHURN/XmJww3206XeokkaMHcJTcFFnDVuon1C8R6JzYPGLM9/hOKx0jcxQFuCRWK7TuxAEc0UjdwKx3WTxrSHs2B9qQpi8siAIWeL6MF8Z4EN2vTUIZxn/Xzbrbyonp+9FUSaQh8dbK8uGVhURHDutxWlR7y4PSCLPVStQlVoSsneFFpWyA7+I0ku3hAhf77gUlpRBs3bT58ImMx5AbWaWAPzWSvlDqsw+DlxlnYsHK+5gRLy+sv/QI9xLIQzREuA104KDET98bd/BDwstHKrUoPNHLq74EAths+mVF1PPPmxnGVEZxZR3TCPUa7vV6aD5RrPObZsgF62RmUfUYYNS7bCqABFR66LsIwBpOsgcVdAKhR3BbK0jNHp7YczHDcAvvaNub7V+XL7bC3ZAboQD6qqjEQct5KpHC38XsTA5oYaiVT9X+4DVh5hq/Z682VQIxhgpT8ijCqvpC11U5i7qauTwKYhDHH2/9otKxyhjG/VkIiAbHpz97uZgz8PsN40m6s2zfWrelldFWvARyZUHMNdQn1Tij+KRhTGzdUjiXkqvkaLUbIZ5Witigb0W/BSqw/9KluprQvTtUoQFYne1xt6fHyd7PtTV4Mx62OiOdSYTlX0jIRlf+YumkSKP6K58uHMrDmhXUz7I02FaFr4OosWUOAB97bloOO0bnTfyAGQ/Ddhn2zNuM8ptnFPKLJnSfRVqrYV6QahE3qRbWz8/nVWOY6ip989+axoZWVngiDSvS+8pdA1+3zQ0YCs0GtnozjAk3iJ2Y04D9WSjSMR9MOgBqARVOJrewNB8sxQjY/78f4T6hD2B/F5z/3IUnhfe9xmRic0Id7kH5GkgMRuubq+3h6Pp6OyCXCy/dURg2Qnx8aWOBHCV4QhbXg1MMZ28QJTY8fM+NJJf5BJ02yqeJRdx1d4853HBCHYYH8G5b2dglQH+niIFDmpw=="
     },
     "size": "123 MB",
     "more": {
